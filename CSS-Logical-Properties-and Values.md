@@ -64,7 +64,7 @@ p {
 
 ### Resultaat
 
-![Schermafbeelding 2022-06-20 om 21.58.05.png](/docs/1-2.png)
+![Schermafbeelding 2022-06-20 om 21.58.05.png](https://github.com/MarkvHeusden/weekly-nerd-2122/blob/master/docs/1-2.png)
 
 ## Writing mode & direction
 
