@@ -94,7 +94,7 @@ Omdat CSS is ontwikkelt met de Engelse taal, geeft het veranderen van de leesric
 }
 ```
 
-Het wijzigen van elk element op deze manier is geen leuk werk en vereist ook veel code. Gelukkig kun je hiervoor ook CSS Logical Properties gebruiken. Je kunt dan het beste dingen als `left`/`right` vervangen door `inline`, `top`/`bottom` door `block`, of `top` door `start` en `bottom` door `end`.
+Het wijzigen van elk element op deze manier is geen leuk werk en vereist ook veel code. Gelukkig kun je hiervoor ook CSS Logical Properties gebruiken. Je kunt dan het beste dingen als `left`/`right` vervangen door `inline`, `top`/`bottom` door `block`, en `top` door `start` en `bottom` door `end`.
 
 Als je talen wil ondersteunen die van onder naar boven lezen kun je zelfs dingen als `width` en `height` vervangen. Bijvoorbeeld `inline-size` voor  `width` en `block-size` voor `height`.
 
