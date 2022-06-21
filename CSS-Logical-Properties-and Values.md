@@ -2,7 +2,7 @@
 
 Wanneer je een meertalige website wil maken kun je te maken krijgen met problemen in de layout wanneer een taal niet van links naar rechts gaat, maar andersom. Of zelfs als de taal van onder naar boven leest. Wanneer dit het geval is, is het erg handig om te kijken naar Logical Properties & Values in CSS. De browser support is inmiddels vrij goed, en ook als je niet met een meertalige website werkt kan het super handig zijn.
 
-![Schermafbeelding 2022-06-20 om 21.42.45.png](/docs/1-1.png)
+![Schermafbeelding 2022-06-20 om 21.42.45.png](https://github.com/MarkvHeusden/weekly-nerd-2122/blob/master/docs/1-1.png)
 
 ## Inline & block
 
