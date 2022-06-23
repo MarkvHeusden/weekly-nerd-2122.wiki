@@ -41,5 +41,6 @@ if ("geolocation" in navigator) {
 
 ## Bronnen
 * https://css-tricks.com/how-supports-works/
+* https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/Feature_detection
 * https://www.shopify.com/partners/blog/what-is-progressive-enhancement-and-why-should-you-careVeroude 
 * https://fronteers.nl/blog/2015/05/ontwikkelen-met-progressive-enhancement
