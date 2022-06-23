@@ -2,7 +2,7 @@
 De ontwikkeling van nieuwe technologiën gaat erg snel. En als front-ender wil je graag de nieuwste features gebruiken op je website om zo de beste, mooiste en interactiefste ervaring te bieden. Maar het is ook belangrijk om oudere browsers en oudere devices te ondersteunen. Om deze reden is het handig om gebruik te maken van Progressive Enhancement. Je begint met een simpele, maar bruikbare versie. Hierin verbeter je stap voor stap de gebruikerservaring als je weet dat de browser of het device dit ondersteund. Deze gebruikerservaring kan je verbeteren door CSS en JavaScript stapsgewijs toe te voegen.
 
 ## Voorbeeld van Progressive Enhancement
-![](https://img.noordhollandsdagblad.nl/awHW1hJ51JjNJSQKup3cpESJ8WA=/1280x853/smart/https%3A%2F%2Fcdn-kiosk-api.telegraaf.nl%2F900df1dc-63ad-11ea-9605-0218eaf05005.jpg)
+![](https://i.regiogroei.cloud/1104x620/4da2fdce-1b09-35f8-8e92-02c3e1ff1242.jpg)
 
 Een voorbeeld vanuit het echte leven om Progressive Enhancement mee te vergelijken zijn roltrappen. Wanneer een roltrap kapot gaat en niet meer werkt, is hij alsnog als normale trap te gebruiken. De werking is minder goed, maar hij werkt nog wel. Bij websites zou dit hetzelfde moeten werken. De website moet bruikbaar zijn, ook als de technologie niet werkt. Mocht de technologie wel beschikbaar zijn, dan kun je de site en de gebruikerservaring hiermee verbeteren.
 
